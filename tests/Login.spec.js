@@ -1,7 +1,7 @@
 import {test, expect, chromium} from '@playwright/test';
 import env from '../env/env.config';
 
-test(" @sanity Login CRM app", async() =>{
+test("@sanity Login CRM app", async() =>{
 
 const browser = await chromium.launch({headless : false})
 
